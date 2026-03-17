@@ -1,0 +1,35 @@
+I've reviewed the design guidelines and codebase. Let me plan and build this.
+
+<Plan>
+## Stealth Calculator Game App
+
+### Backend (server.py)
+- POST `/api/scores` - Save game score
+- GET `/api/scores/{game}` - Get high scores for a game
+- GET `/api/scores/top` - Get top scores across all games
+
+### Frontend Structure
+1. **App.js** - Main container, 360x600px centered
+2. **Calculator.jsx** - Full working calculator + "1337=" secret code detection
+3. **GameMenu.jsx** - Game selection screen with 4 games
+4. **GameContainer.jsx** - Wrapper with score header + back button
+5. **TicTacToe.jsx** - Tic-Tac-Toe vs AI
+6. **SnakeGame.jsx** - Classic Snake
+7. **Game2048.jsx** - 2048 number puzzle
+8. **MemoryMatch.jsx** - Card flip memory game
+
+### Key Design
+- Calculator: iOS-style dark calculator, solid black, orange operators
+- Games: Cyberpunk terminal look (green-on-black, JetBrains Mono)
+- framer-motion for transitions
+- Scores persisted in MongoDB
+</Plan>
+
+Let me install framer-motion first, then create all files in parallel:
+Action: $ cd /app/frontend && yarn add framer-motion 2>&1 | tail -5
+Observation: └─ framer-motion@12.38.0
+info All dependencies
+├─ framer-motion@12.38.0
+└─ motion-dom@12.38.0
+Done in 47.64s.
+Exit code: 0
